@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profil Narasumber</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#0d0e3d;
+    color:white;
+    font-family:Arial,sans-serif;
+    padding:30px;
+}
+
+.container{
+    max-width:1400px;
+    margin:auto;
+    display:flex;
+    gap:30px;
+    animation:fade 1s ease-in-out;
+}
+
+/* FOTO */
+
+.left{
+    flex:0 0 320px;
+}
+
+.left img{
+    width:100%;
+    height:auto;
+    border-radius:4px;
+}
+
+.notlp{
+    margin-top:15px;
+    text-align:center;
+    font-size:14px;
+}
+
+/* KONTEN */
+
+.right{
+    flex:1;
+}
+
+.nama{
+    margin-bottom:30px;
+}
+
+.nama ul{
+    list-style:none;
+}
+
+.nama li{
+    margin-bottom:8px;
+    font-size:1.1rem;
+}
+
+/* SECTION */
+
+.section{
+    margin-bottom:25px;
+}
+
+.line{
+    width:100%;
+    height:2px;
+    background:#00ffbf;
+    margin-bottom:10px;
+}
+
+.title{
+    display:inline-block;
+    background:#00ffbf;
+    color:black;
+    padding:6px 18px;
+    border-radius:90px 0 0 5px;
+    margin-bottom:10px;
+    float:right;
+}
+
+.content{
+    clear:both;
+    text-align:justify;
+    line-height:1.7;
+}
+
+.abt{
+    text-align:right;
+    margin-top:20px;
+}
+
+.abt a{
+    text-decoration:none;
+    background:#00ffbf;
+    color:black;
+    padding:8px 18px;
+    border-radius:0 0 0 90px;
+}
+
+/* ANIMASI */
+
+@keyframes fade{
+    from{
+        opacity:0;
+    }
+    to{
+        opacity:1;
+    }
+}
+
+/* TABLET */
+
+@media (max-width:1024px){
+
+    .container{
+        flex-direction:column;
+    }
+
+    .left{
+        width:100%;
+        max-width:350px;
+        margin:auto;
+    }
+
+    .notlp{
+        margin-bottom:20px;
+    }
+
+    .abt{
+        text-align:center;
+    }
+}
+
+/* HP */
+
+@media (max-width:768px){
+
+    body{
+        padding:15px;
+    }
+
+    .title{
+        width:100%;
+        text-align:center;
+        border-radius:30px;
+        float:none;
+    }
+
+    .content{
+        margin-top:10px;
+    }
+
+    .nama li{
+        font-size:1rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="left">
+
+        <img src="https://cdn.phototourl.com/free/2026-03-30-c2f2fa22-90a1-429f-a42c-3e9155edbd36.jpg" alt="Foto">
+
+        <div class="notlp">
+            <p>No: 0895347674833</p>
+            <p>Email: coksintha.harapan@gmail.com</p>
+        </div>
+
+    </div>
+
+    <div class="right">
+
+        <div class="nama">
+            <ul>
+                <li><strong>Nama:</strong> Tjokorda Istri Agung Sintha Devi</li>
+                <li><strong>Gelar:</strong> S.Pd</li>
+                <li><strong>Kelahiran:</strong> Denpasar, 27 Mei 2000</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <div class="line"></div>
+            <div class="title">Masa Kecil</div>
+            <div class="content">
+                Masa kecil Beliau diwarnai dengan kegiatan bermain dan belajar selayaknya anak-anak pada umumnya, termasuk pengalaman singkat bersekolah TK di Klungkung sebelum kembali menetap di Denpasar. Kenangan paling berkesan bagi Beliau adalah momen akhir pekan bersama keluarga di pameran wahana permainan serta keberhasilannya belajar naik sepeda hingga mampu berangkat sekolah dasar secara mandiri.
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="line"></div>
+            <div class="title">Pendidikan</div>
+            <div class="content">
+                Dalam perjalanan akademisnya, Beliau merupakan sosok yang sangat menyukai proses menghafal meskipun tidak terpaku pada satu mata pelajaran tertentu. Beliau menaruh hormat kepada seluruh gurunya yang masing-masing memberikan wawasan unik, serta sangat mensyukuri kehadiran teman-teman sekolah yang menjadi sahabat dekatnya hingga saat ini.
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="line"></div>
+            <div class="title">Karir</div>
+            <div class="content">
+                Segera setelah menyelesaikan yudisium pada tahun 2022, Beliau langsung memulai kariernya sebagai pengajar di SMK TI Bali Global Denpasar atas rekomendasi dosennya. Sebagai pendidik muda, Beliau menghadapi tantangan dalam memahami karakteristik siswa dan tuntutan untuk terus beradaptasi dengan perkembangan zaman.
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="line"></div>
+            <div class="title">Kehidupan Pribadi</div>
+            <div class="content">
+                Di luar kesibukan profesionalnya, Beliau mengisi waktu luang dengan menonton film atau membaca novel sebagai bentuk penyaluran hobi. Beliau menjadikan orang tua dan dirinya sendiri sebagai sumber motivasi utama.
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="line"></div>
+            <div class="title">Pesan</div>
+            <div class="content">
+                Beliau membawa pesan mendalam tentang pentingnya memanusiakan manusia dan memiliki kontrol diri agar tidak memaksakan sesuatu yang tidak sejalan. Beliau mendorong orang lain untuk tidak pernah takut mencoba hal baru.
+            </div>
+        </div>
+
+        <div class="abt">
+            <a href="halaman2.html">About Us</a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
